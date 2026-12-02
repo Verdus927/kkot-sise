@@ -1036,5 +1036,11 @@
   "model": "gpt-image-2.5-sunburst",
   "transparent": true,
   "status": "승인"
+ },
+ "카랑코에": {
+  "date": "2026-12-02",
+  "model": "gpt-image-2.5-sunburst",
+  "transparent": true,
+  "status": "검수 대기"
  }
 }
