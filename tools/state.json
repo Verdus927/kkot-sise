@@ -1,1052 +1,1052 @@
 {
- "코스모스": {
-  "date": "2026-10-28",
-  "model": "ChatGPT(수동)",
-  "status": "수동 제작"
- },
- "튜립": {
-  "date": "2026-10-28",
-  "model": "ChatGPT(수동)",
-  "status": "수동 제작"
- },
- "쿠루쿠마": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "석죽": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "백일홍": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "옥시페탈륨": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "메리골드": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "천일홍": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "베로니카": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "스카비오사": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "용담": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "브바르디아": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "후록스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "부들레야": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아미초": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아스그레피아스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "층꽃": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "등골나무": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "루스커스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "멜라루카": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "비부리움": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "쥐똥나무": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "캐모마일": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "파니쿰": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "편백": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "도라지꽃": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "루드베키아": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "사루비아": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "솔리다고": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아스파라거스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "헬리옵시스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "꽃고추": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "몬스테라": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "개미취": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "연밥": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "조팝": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "핑크뮬리": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "극락조화": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "글로리오사": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "냉이초": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "산더소니아": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "설유화": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "솔리다스터": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아네모네": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "영춘화": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "오니소갈룸": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "폴리안테스": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "셀륨": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "여우얼굴": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "피토스포륨": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "꽈리": {
-  "date": "2026-10-28",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "심포리카르포스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "엽란": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "버들나무": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "소철": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "풍선초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "광나무(여정목)": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "스모그트리": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "알피니아": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "조": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "홍가시": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아스틸베": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "마가렛": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "금사철": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "상사화": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "에키네시아": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "에키놉스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "작살나무": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "연꽃": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "하이페리콤": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "남천": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아카시아": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "헬레늄": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아게라덤": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아이리스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "억새풀": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "금어초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "캄파눌라": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "마타리": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "리아트리스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "부추꽃": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "수선": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "히야신스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "심비디움": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "맥문동": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "부들": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "수수": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "유포로비아": {
-  "date": "2026-11-27",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "데이지": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "델피니움": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "디디스커스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "케로네": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "라넌큘러스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "덴파레": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "부프리움": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "까치밥": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "꽃양배추": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "라이스플라워": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "속새": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "시레네": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "트리플륨": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "돈나무": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "명자란": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "천조초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "이끼시아": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "다정금": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "백야": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "보류",
-  "note": "정체 불확실(서양등골나물 추정). 그림은 originals/보류 에 보관, 확인되면 다시 사용"
- },
- "싸리": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아가판서스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "아그로템마": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "유도화": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "치자": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "팜파스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "소재": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "열매": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "허브": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "그라스": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "호엽란": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "기린초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "노무라": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "토마토": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "에렌지움": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "종려": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "절지": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "보리사초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "불노초": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "신지매": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "잎안개": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "각구도라": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "탑사철": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "절화": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "사철나무": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "니겔라": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "스위트피": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "왁스플라워": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "작약": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "프리지아": {
-  "date": "2026-10-29",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "양란": {
-  "date": "2026-11-04",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "야생화": {
-  "date": "2026-11-04",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "버버스콤": {
-  "date": "2026-11-11",
-  "model": "ChatGPT(수동)",
-  "status": "승인"
- },
- "비단향": {
-  "date": "2026-11-11",
-  "model": "ChatGPT(수동)",
-  "status": "승인"
- },
- "금잔화": {
-  "date": "2026-11-18",
-  "model": "ChatGPT(수동)",
-  "status": "승인"
- },
- "헬레보루스": {
-  "date": "2026-11-18",
-  "model": "ChatGPT(수동)",
-  "status": "승인"
- },
- "목화": {
-  "date": "2026-11-18",
-  "model": "ChatGPT(수동)",
-  "status": "승인"
- },
- "장미_하젤": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_푸에고": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_쥬밀리아": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_빅토리아": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_차밍레이스(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_헤라": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_마루시아": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_클라린스": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_캐롤라인": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_웨딩인바이트(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_디온(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_만다라": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_굿무드(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_스노우블라썸(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_실바써니(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_일레오스": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_실바핑크(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_파엘라": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_부루트": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미_자나(sp)": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "장미": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "리시안사스": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "글라디올러스": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "안개": {
-  "date": "2026-11-18",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "홍죽": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "반다": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "이베리스": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "화살나무": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "동백": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "루피너스": {
-  "date": "2026-11-25",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "승인"
- },
- "카랑코에": {
-  "date": "2026-12-02",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- },
- "시네라리아": {
-  "date": "2026-12-02",
-  "model": "gpt-image-2.5-sunburst",
-  "transparent": true,
-  "status": "검수 대기"
- }
+  "코스모스": {
+    "date": "2026-10-28",
+    "model": "ChatGPT(수동)",
+    "status": "수동 제작"
+  },
+  "튜립": {
+    "date": "2026-10-28",
+    "model": "ChatGPT(수동)",
+    "status": "수동 제작"
+  },
+  "쿠루쿠마": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "석죽": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "백일홍": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "옥시페탈륨": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "메리골드": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "천일홍": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "베로니카": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "스카비오사": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "용담": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "브바르디아": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "후록스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "부들레야": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아미초": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아스그레피아스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "층꽃": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "등골나무": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "루스커스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "멜라루카": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "비부리움": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "쥐똥나무": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "캐모마일": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "파니쿰": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "편백": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "도라지꽃": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "루드베키아": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "사루비아": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "솔리다고": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아스파라거스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "헬리옵시스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "꽃고추": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "몬스테라": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "개미취": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "연밥": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "조팝": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "핑크뮬리": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "극락조화": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "글로리오사": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "냉이초": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "산더소니아": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "설유화": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "솔리다스터": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아네모네": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "영춘화": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "오니소갈룸": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "폴리안테스": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "셀륨": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "여우얼굴": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "피토스포륨": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "꽈리": {
+    "date": "2026-10-28",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "심포리카르포스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "엽란": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "버들나무": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "소철": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "풍선초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "광나무(여정목)": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "스모그트리": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "알피니아": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "조": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "홍가시": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아스틸베": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "마가렛": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "금사철": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "상사화": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "에키네시아": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "에키놉스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "작살나무": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "연꽃": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "하이페리콤": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "남천": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아카시아": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "헬레늄": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아게라덤": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아이리스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "억새풀": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "금어초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "캄파눌라": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "마타리": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "리아트리스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "부추꽃": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "수선": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "히야신스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "심비디움": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "맥문동": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "부들": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "수수": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "유포로비아": {
+    "date": "2026-11-27",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "데이지": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "델피니움": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "디디스커스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "케로네": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "라넌큘러스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "덴파레": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "부프리움": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "까치밥": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "꽃양배추": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "라이스플라워": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "속새": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "시레네": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "트리플륨": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "돈나무": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "명자란": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "천조초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "이끼시아": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "다정금": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "백야": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "보류",
+    "note": "정체 불확실(서양등골나물 추정). 그림은 originals/보류 에 보관, 확인되면 다시 사용"
+  },
+  "싸리": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아가판서스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "아그로템마": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "유도화": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "치자": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "팜파스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "소재": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "열매": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "허브": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "그라스": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "호엽란": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "기린초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "노무라": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "토마토": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "에렌지움": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "종려": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "절지": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "보리사초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "불노초": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "신지매": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "잎안개": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "각구도라": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "탑사철": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "절화": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "사철나무": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "니겔라": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "스위트피": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "왁스플라워": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "작약": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "프리지아": {
+    "date": "2026-10-29",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "양란": {
+    "date": "2026-11-04",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "야생화": {
+    "date": "2026-11-04",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "버버스콤": {
+    "date": "2026-11-11",
+    "model": "ChatGPT(수동)",
+    "status": "승인"
+  },
+  "비단향": {
+    "date": "2026-11-11",
+    "model": "ChatGPT(수동)",
+    "status": "승인"
+  },
+  "금잔화": {
+    "date": "2026-11-18",
+    "model": "ChatGPT(수동)",
+    "status": "승인"
+  },
+  "헬레보루스": {
+    "date": "2026-11-18",
+    "model": "ChatGPT(수동)",
+    "status": "승인"
+  },
+  "목화": {
+    "date": "2026-11-18",
+    "model": "ChatGPT(수동)",
+    "status": "승인"
+  },
+  "장미_하젤": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_푸에고": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_쥬밀리아": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_빅토리아": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_차밍레이스(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_헤라": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_마루시아": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_클라린스": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_캐롤라인": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_웨딩인바이트(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_디온(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_만다라": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_굿무드(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_스노우블라썸(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_실바써니(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_일레오스": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_실바핑크(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_파엘라": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_부루트": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미_자나(sp)": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "장미": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "리시안사스": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "글라디올러스": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "안개": {
+    "date": "2026-11-18",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "검수 대기"
+  },
+  "홍죽": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "반다": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "이베리스": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "화살나무": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "동백": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "루피너스": {
+    "date": "2026-11-25",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "카랑코에": {
+    "date": "2026-12-02",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  },
+  "시네라리아": {
+    "date": "2026-12-02",
+    "model": "gpt-image-2.5-sunburst",
+    "transparent": true,
+    "status": "승인"
+  }
 }
