@@ -1,5 +1,6 @@
 {
 "dates": [
+"2026-12-02",
 "2026-11-30",
 "2026-11-20",
 "2026-11-18",
@@ -26,248 +27,269 @@
 "items": [
 {
 "name": "장미",
-"days": 22,
-"qty": 400707,
-"amount": 4159279750,
+"days": 23,
+"qty": 413654,
+"amount": 4349599580,
 "varieties": 201
 },
 {
 "name": "리시안사스",
-"days": 22,
-"qty": 125649,
-"amount": 1415684170,
-"varieties": 80
+"days": 23,
+"qty": 131728,
+"amount": 1499798000,
+"varieties": 82
 },
 {
 "name": "국화",
-"days": 22,
-"qty": 428567,
-"amount": 1204775970,
-"varieties": 208
+"days": 23,
+"qty": 445092,
+"amount": 1261882260,
+"varieties": 212
 },
 {
 "name": "거베라",
-"days": 22,
-"qty": 266380,
-"amount": 1143352110,
-"varieties": 30
+"days": 23,
+"qty": 278409,
+"amount": 1211151060,
+"varieties": 31
 },
 {
 "name": "칼라",
-"days": 22,
-"qty": 64988,
-"amount": 458204393,
-"varieties": 30
+"days": 23,
+"qty": 68609,
+"amount": 485438923,
+"varieties": 32
 },
 {
 "name": "백합",
-"days": 22,
-"qty": 53724,
-"amount": 457921110,
+"days": 23,
+"qty": 55700,
+"amount": 478045120,
 "varieties": 44
 },
 {
 "name": "옥시페탈륨",
-"days": 22,
-"qty": 39150,
-"amount": 360758440,
+"days": 23,
+"qty": 40516,
+"amount": 378734290,
 "varieties": 9
 },
 {
 "name": "스톡크",
-"days": 22,
-"qty": 140838,
-"amount": 326541790,
-"varieties": 16
+"days": 23,
+"qty": 147454,
+"amount": 360667030,
+"varieties": 17
 },
 {
 "name": "다알리아",
-"days": 22,
-"qty": 25383,
-"amount": 312347650,
+"days": 23,
+"qty": 25886,
+"amount": 321637450,
 "varieties": 26
 },
 {
 "name": "안개",
-"days": 22,
-"qty": 19525,
-"amount": 287277500,
+"days": 23,
+"qty": 20816,
+"amount": 303009880,
 "varieties": 9
 },
 {
 "name": "공작초",
-"days": 22,
-"qty": 35976,
-"amount": 229417670,
+"days": 23,
+"qty": 37223,
+"amount": 239810970,
 "varieties": 16
 },
 {
 "name": "유칼립투스",
-"days": 22,
-"qty": 49572,
-"amount": 199052280,
+"days": 23,
+"qty": 53124,
+"amount": 215919930,
 "varieties": 9
 },
 {
 "name": "보리사초",
-"days": 22,
-"qty": 25531,
-"amount": 180334120,
+"days": 23,
+"qty": 26360,
+"amount": 186479070,
 "varieties": 1
 },
 {
 "name": "튜립",
-"days": 22,
-"qty": 11858,
-"amount": 163064630,
+"days": 23,
+"qty": 12410,
+"amount": 171151320,
 "varieties": 17
 },
 {
 "name": "파니쿰",
-"days": 22,
-"qty": 22878,
-"amount": 145766030,
+"days": 23,
+"qty": 23424,
+"amount": 151870300,
 "varieties": 3
 },
 {
 "name": "글라디올러스",
-"days": 22,
-"qty": 15390,
-"amount": 140827650,
+"days": 23,
+"qty": 16035,
+"amount": 148603380,
 "varieties": 17
-},
-{
-"name": "아미초",
-"days": 22,
-"qty": 16523,
-"amount": 137429420,
-"varieties": 5
 },
 {
 "name": "호접란",
-"days": 9,
-"qty": 18414,
-"amount": 132316170,
-"varieties": 31
-},
-{
-"name": "안시리움",
-"days": 22,
-"qty": 41903,
-"amount": 128233130,
-"varieties": 18
-},
-{
-"name": "스타티스",
-"days": 22,
-"qty": 15056,
-"amount": 126760430,
-"varieties": 20
+"days": 10,
+"qty": 20062,
+"amount": 147307600,
+"varieties": 32
 },
 {
 "name": "라넌큘러스",
-"days": 17,
-"qty": 8532,
-"amount": 120970940,
+"days": 18,
+"qty": 10263,
+"amount": 143908280,
+"varieties": 24
+},
+{
+"name": "아미초",
+"days": 23,
+"qty": 17114,
+"amount": 141125530,
+"varieties": 5
+},
+{
+"name": "스타티스",
+"days": 23,
+"qty": 16042,
+"amount": 137872050,
 "varieties": 20
 },
 {
-"name": "맨드라미",
-"days": 22,
-"qty": 28159,
-"amount": 119371140,
-"varieties": 30
+"name": "안시리움",
+"days": 23,
+"qty": 42944,
+"amount": 130940010,
+"varieties": 18
 },
 {
 "name": "금어초",
-"days": 21,
-"qty": 30466,
-"amount": 116033440,
+"days": 22,
+"qty": 32986,
+"amount": 125050150,
 "varieties": 17
 },
 {
+"name": "맨드라미",
+"days": 23,
+"qty": 28407,
+"amount": 120973790,
+"varieties": 30
+},
+{
 "name": "해바라기",
-"days": 22,
-"qty": 36818,
-"amount": 111854180,
+"days": 23,
+"qty": 37134,
+"amount": 113985710,
 "varieties": 20
 },
 {
-"name": "메리골드",
-"days": 22,
-"qty": 22207,
-"amount": 95933500,
-"varieties": 8
-},
-{
 "name": "시레네",
-"days": 22,
-"qty": 11855,
-"amount": 91979930,
+"days": 23,
+"qty": 12896,
+"amount": 100490820,
 "varieties": 2
 },
 {
+"name": "메리골드",
+"days": 23,
+"qty": 22498,
+"amount": 98789750,
+"varieties": 8
+},
+{
 "name": "캐모마일",
-"days": 22,
-"qty": 13416,
-"amount": 87515600,
+"days": 23,
+"qty": 14569,
+"amount": 94554720,
 "varieties": 3
 },
 {
 "name": "천일홍",
-"days": 22,
-"qty": 19909,
-"amount": 82190200,
+"days": 23,
+"qty": 20686,
+"amount": 86675410,
 "varieties": 8
 },
 {
 "name": "스카비오사",
-"days": 22,
-"qty": 10167,
-"amount": 69242920,
+"days": 23,
+"qty": 10924,
+"amount": 73483460,
 "varieties": 7
 },
 {
 "name": "노무라",
-"days": 22,
-"qty": 26360,
-"amount": 63065100,
+"days": 23,
+"qty": 27480,
+"amount": 65727500,
 "varieties": 1
 },
 {
-"name": "냉이초",
-"days": 22,
-"qty": 8246,
-"amount": 55840050,
-"varieties": 1
-},
-{
-"name": "코스모스",
-"days": 22,
-"qty": 8868,
-"amount": 55212370,
-"varieties": 11
-},
-{
-"name": "석죽",
-"days": 22,
-"qty": 10881,
-"amount": 52554570,
+"name": "델피니움",
+"days": 13,
+"qty": 4972,
+"amount": 61889030,
 "varieties": 13
 },
 {
-"name": "영춘화",
-"days": 22,
-"qty": 13527,
-"amount": 51226560,
+"name": "냉이초",
+"days": 23,
+"qty": 8499,
+"amount": 57780150,
 "varieties": 1
 },
 {
+"name": "석죽",
+"days": 23,
+"qty": 11821,
+"amount": 57383770,
+"varieties": 13
+},
+{
+"name": "코스모스",
+"days": 23,
+"qty": 9123,
+"amount": 56856750,
+"varieties": 12
+},
+{
+"name": "열매",
+"days": 23,
+"qty": 7092,
+"amount": 54890840,
+"varieties": 8
+},
+{
 "name": "절화",
-"days": 22,
-"qty": 9856,
-"amount": 51182610,
+"days": 23,
+"qty": 10096,
+"amount": 53220660,
 "varieties": 10
+},
+{
+"name": "영춘화",
+"days": 23,
+"qty": 13902,
+"amount": 52925730,
+"varieties": 1
+},
+{
+"name": "마가렛",
+"days": 22,
+"qty": 3733,
+"amount": 52157240,
+"varieties": 1
 },
 {
 "name": "설유화",
@@ -277,60 +299,67 @@
 "varieties": 1
 },
 {
-"name": "델피니움",
-"days": 12,
-"qty": 3895,
-"amount": 50909180,
-"varieties": 13
-},
-{
-"name": "열매",
-"days": 22,
-"qty": 6541,
-"amount": 48906490,
-"varieties": 8
-},
-{
 "name": "디디스커스",
-"days": 22,
-"qty": 5628,
-"amount": 46298720,
+"days": 23,
+"qty": 5930,
+"amount": 48916580,
 "varieties": 2
 },
 {
-"name": "마가렛",
-"days": 21,
-"qty": 3175,
-"amount": 45744380,
-"varieties": 1
-},
-{
 "name": "글로리오사",
-"days": 22,
-"qty": 4800,
-"amount": 45468160,
+"days": 23,
+"qty": 4816,
+"amount": 45771360,
 "varieties": 1
 },
 {
 "name": "솔리다스터",
-"days": 22,
-"qty": 7039,
-"amount": 39066940,
+"days": 23,
+"qty": 7694,
+"amount": 43156260,
 "varieties": 1
 },
 {
+"name": "알스트메리아",
+"days": 23,
+"qty": 6095,
+"amount": 39963990,
+"varieties": 2
+},
+{
 "name": "심비디움",
-"days": 18,
-"qty": 6991,
-"amount": 37656540,
+"days": 19,
+"qty": 7638,
+"amount": 39910290,
 "varieties": 7
 },
 {
-"name": "알스트메리아",
-"days": 22,
-"qty": 5541,
-"amount": 35928290,
-"varieties": 2
+"name": "절지",
+"days": 23,
+"qty": 8129,
+"amount": 39098120,
+"varieties": 11
+},
+{
+"name": "심포리카르포스",
+"days": 23,
+"qty": 8142,
+"amount": 35645630,
+"varieties": 4
+},
+{
+"name": "루스커스",
+"days": 23,
+"qty": 21298,
+"amount": 34552940,
+"varieties": 3
+},
+{
+"name": "캄파눌라",
+"days": 21,
+"qty": 3535,
+"amount": 34394020,
+"varieties": 5
 },
 {
 "name": "용담",
@@ -340,53 +369,39 @@
 "varieties": 5
 },
 {
-"name": "심포리카르포스",
-"days": 22,
-"qty": 7881,
-"amount": 33801030,
+"name": "후록스",
+"days": 23,
+"qty": 3791,
+"amount": 32333340,
 "varieties": 4
 },
 {
-"name": "루스커스",
-"days": 22,
-"qty": 20406,
-"amount": 32971740,
-"varieties": 3
-},
-{
 "name": "클레마티스",
-"days": 22,
-"qty": 3717,
-"amount": 31844520,
+"days": 23,
+"qty": 3781,
+"amount": 32280520,
 "varieties": 14
 },
 {
 "name": "홍가시",
-"days": 22,
-"qty": 4436,
-"amount": 31168870,
+"days": 23,
+"qty": 4505,
+"amount": 31468160,
 "varieties": 1
-},
-{
-"name": "절지",
-"days": 22,
-"qty": 6746,
-"amount": 31133070,
-"varieties": 11
-},
-{
-"name": "후록스",
-"days": 22,
-"qty": 3595,
-"amount": 30776490,
-"varieties": 4
 },
 {
 "name": "산더소니아",
-"days": 21,
-"qty": 1542,
-"amount": 29913050,
+"days": 22,
+"qty": 1552,
+"amount": 30348050,
 "varieties": 1
+},
+{
+"name": "아스그레피아스",
+"days": 23,
+"qty": 2534,
+"amount": 30021730,
+"varieties": 3
 },
 {
 "name": "베로니카",
@@ -396,39 +411,39 @@
 "varieties": 3
 },
 {
-"name": "아스그레피아스",
-"days": 22,
-"qty": 2526,
-"amount": 29781730,
-"varieties": 3
-},
-{
-"name": "캄파눌라",
-"days": 20,
-"qty": 2994,
-"amount": 28194970,
-"varieties": 5
-},
-{
 "name": "허브",
-"days": 22,
-"qty": 6916,
-"amount": 27952610,
+"days": 23,
+"qty": 7175,
+"amount": 28774760,
 "varieties": 6
 },
 {
-"name": "수국",
-"days": 21,
-"qty": 3583,
-"amount": 24582180,
-"varieties": 12
+"name": "편백",
+"days": 23,
+"qty": 15289,
+"amount": 26716800,
+"varieties": 3
 },
 {
 "name": "아스틸베",
-"days": 19,
-"qty": 1758,
-"amount": 24020180,
-"varieties": 2
+"days": 20,
+"qty": 1940,
+"amount": 26453980,
+"varieties": 3
+},
+{
+"name": "수국",
+"days": 22,
+"qty": 3990,
+"amount": 26318780,
+"varieties": 13
+},
+{
+"name": "프리지아",
+"days": 6,
+"qty": 6741,
+"amount": 23940700,
+"varieties": 5
 },
 {
 "name": "솔리다고",
@@ -438,31 +453,24 @@
 "varieties": 2
 },
 {
-"name": "편백",
-"days": 22,
-"qty": 13601,
-"amount": 22872160,
-"varieties": 3
-},
-{
 "name": "소재",
-"days": 22,
-"qty": 7082,
-"amount": 21611530,
+"days": 23,
+"qty": 7650,
+"amount": 23372020,
 "varieties": 1
 },
 {
 "name": "브바르디아",
-"days": 17,
-"qty": 1937,
-"amount": 18836090,
+"days": 18,
+"qty": 1969,
+"amount": 19331190,
 "varieties": 4
 },
 {
 "name": "꽃양배추",
-"days": 12,
-"qty": 10320,
-"amount": 17780500,
+"days": 13,
+"qty": 10820,
+"amount": 18330500,
 "varieties": 7
 },
 {
@@ -473,31 +481,38 @@
 "varieties": 3
 },
 {
-"name": "프리지아",
-"days": 5,
-"qty": 4831,
-"amount": 17220440,
-"varieties": 5
-},
-{
 "name": "아게라덤",
-"days": 22,
-"qty": 4907,
-"amount": 16162550,
+"days": 23,
+"qty": 5194,
+"amount": 17343180,
 "varieties": 1
 },
 {
+"name": "아이리스",
+"days": 21,
+"qty": 3283,
+"amount": 16968740,
+"varieties": 2
+},
+{
 "name": "소철",
-"days": 22,
-"qty": 9304,
-"amount": 15990160,
+"days": 23,
+"qty": 9826,
+"amount": 16905480,
 "varieties": 1
 },
 {
 "name": "불노초",
-"days": 19,
-"qty": 4422,
-"amount": 15472310,
+"days": 20,
+"qty": 4830,
+"amount": 16816230,
+"varieties": 1
+},
+{
+"name": "잎안개",
+"days": 23,
+"qty": 3264,
+"amount": 15333490,
 "varieties": 1
 },
 {
@@ -508,31 +523,24 @@
 "varieties": 2
 },
 {
-"name": "아이리스",
-"days": 20,
-"qty": 2847,
-"amount": 14844030,
+"name": "극락조화",
+"days": 23,
+"qty": 1276,
+"amount": 14277830,
+"varieties": 1
+},
+{
+"name": "남천",
+"days": 13,
+"qty": 5224,
+"amount": 14094340,
 "varieties": 2
 },
 {
-"name": "잎안개",
-"days": 22,
-"qty": 3171,
-"amount": 14617390,
-"varieties": 1
-},
-{
-"name": "극락조화",
-"days": 22,
-"qty": 1256,
-"amount": 14105230,
-"varieties": 1
-},
-{
 "name": "엽란",
-"days": 22,
-"qty": 14667,
-"amount": 13509600,
+"days": 23,
+"qty": 15577,
+"amount": 14073100,
 "varieties": 4
 },
 {
@@ -543,17 +551,10 @@
 "varieties": 15
 },
 {
-"name": "남천",
-"days": 12,
-"qty": 4828,
-"amount": 12190780,
-"varieties": 2
-},
-{
 "name": "천조초",
-"days": 11,
-"qty": 791,
-"amount": 9881120,
+"days": 12,
+"qty": 795,
+"amount": 9949920,
 "varieties": 4
 },
 {
@@ -579,17 +580,31 @@
 },
 {
 "name": "부들레야",
-"days": 22,
-"qty": 3124,
-"amount": 8630370,
+"days": 23,
+"qty": 3143,
+"amount": 8737720,
 "varieties": 4
 },
 {
 "name": "백일홍",
-"days": 20,
-"qty": 1914,
-"amount": 8606210,
+"days": 21,
+"qty": 1926,
+"amount": 8680010,
 "varieties": 8
+},
+{
+"name": "왁스플라워",
+"days": 3,
+"qty": 597,
+"amount": 7930930,
+"varieties": 1
+},
+{
+"name": "아그로템마",
+"days": 10,
+"qty": 374,
+"amount": 7761900,
+"varieties": 1
 },
 {
 "name": "멜라루카",
@@ -599,24 +614,24 @@
 "varieties": 3
 },
 {
-"name": "아그로템마",
-"days": 9,
-"qty": 320,
-"amount": 6767400,
-"varieties": 1
+"name": "아네모네",
+"days": 18,
+"qty": 577,
+"amount": 7606840,
+"varieties": 3
 },
 {
-"name": "아네모네",
-"days": 17,
-"qty": 509,
-"amount": 6647720,
+"name": "아카시아",
+"days": 10,
+"qty": 1112,
+"amount": 7005530,
 "varieties": 3
 },
 {
 "name": "니겔라",
-"days": 11,
-"qty": 384,
-"amount": 6280800,
+"days": 12,
+"qty": 446,
+"amount": 6953000,
 "varieties": 2
 },
 {
@@ -627,11 +642,18 @@
 "varieties": 3
 },
 {
-"name": "아카시아",
-"days": 9,
-"qty": 877,
-"amount": 5659390,
+"name": "카네이션",
+"days": 18,
+"qty": 1796,
+"amount": 5591950,
 "varieties": 3
+},
+{
+"name": "라이스플라워",
+"days": 8,
+"qty": 516,
+"amount": 5496260,
+"varieties": 1
 },
 {
 "name": "그라스",
@@ -641,24 +663,17 @@
 "varieties": 2
 },
 {
-"name": "카네이션",
-"days": 17,
-"qty": 1726,
-"amount": 5263350,
-"varieties": 3
-},
-{
 "name": "풍선초",
-"days": 17,
-"qty": 1202,
-"amount": 5244040,
+"days": 18,
+"qty": 1229,
+"amount": 5322610,
 "varieties": 2
 },
 {
-"name": "라이스플라워",
-"days": 7,
-"qty": 464,
-"amount": 4875900,
+"name": "양란",
+"days": 8,
+"qty": 501,
+"amount": 4550950,
 "varieties": 1
 },
 {
@@ -670,10 +685,17 @@
 },
 {
 "name": "트리플륨",
-"days": 19,
-"qty": 1113,
-"amount": 3880820,
+"days": 20,
+"qty": 1172,
+"amount": 4239290,
 "varieties": 3
+},
+{
+"name": "층꽃",
+"days": 13,
+"qty": 675,
+"amount": 3923830,
+"varieties": 2
 },
 {
 "name": "헬리옵시스",
@@ -683,32 +705,11 @@
 "varieties": 1
 },
 {
-"name": "왁스플라워",
-"days": 2,
-"qty": 295,
-"amount": 3787450,
-"varieties": 1
-},
-{
-"name": "양란",
-"days": 7,
-"qty": 401,
-"amount": 3764960,
-"varieties": 1
-},
-{
 "name": "사루비아",
-"days": 18,
-"qty": 507,
-"amount": 3673560,
+"days": 19,
+"qty": 519,
+"amount": 3781560,
 "varieties": 3
-},
-{
-"name": "층꽃",
-"days": 12,
-"qty": 640,
-"amount": 3608830,
-"varieties": 2
 },
 {
 "name": "쥐똥나무",
@@ -719,9 +720,9 @@
 },
 {
 "name": "비부리움",
-"days": 22,
-"qty": 835,
-"amount": 3071990,
+"days": 23,
+"qty": 860,
+"amount": 3165740,
 "varieties": 2
 },
 {
@@ -733,9 +734,9 @@
 },
 {
 "name": "피토스포륨",
-"days": 21,
-"qty": 624,
-"amount": 2585240,
+"days": 22,
+"qty": 645,
+"amount": 2685200,
 "varieties": 1
 },
 {
@@ -754,10 +755,17 @@
 },
 {
 "name": "돈나무",
-"days": 20,
-"qty": 626,
-"amount": 2152050,
+"days": 21,
+"qty": 648,
+"amount": 2247750,
 "varieties": 2
+},
+{
+"name": "헬레보루스",
+"days": 3,
+"qty": 79,
+"amount": 1940000,
+"varieties": 4
 },
 {
 "name": "신지매",
@@ -775,9 +783,16 @@
 },
 {
 "name": "까치밥",
-"days": 11,
-"qty": 198,
-"amount": 1448100,
+"days": 12,
+"qty": 225,
+"amount": 1561180,
+"varieties": 1
+},
+{
+"name": "카랑코에",
+"days": 2,
+"qty": 160,
+"amount": 1410000,
 "varieties": 1
 },
 {
@@ -789,9 +804,16 @@
 },
 {
 "name": "호엽란",
-"days": 17,
-"qty": 700,
-"amount": 1239550,
+"days": 18,
+"qty": 735,
+"amount": 1298350,
+"varieties": 2
+},
+{
+"name": "이베리스",
+"days": 4,
+"qty": 110,
+"amount": 1249870,
 "varieties": 2
 },
 {
@@ -809,6 +831,13 @@
 "varieties": 2
 },
 {
+"name": "조",
+"days": 9,
+"qty": 372,
+"amount": 1144420,
+"varieties": 1
+},
+{
 "name": "도라지꽃",
 "days": 7,
 "qty": 157,
@@ -816,10 +845,10 @@
 "varieties": 2
 },
 {
-"name": "조",
-"days": 8,
-"qty": 345,
-"amount": 1052620,
+"name": "금잔화",
+"days": 7,
+"qty": 299,
+"amount": 925100,
 "varieties": 1
 },
 {
@@ -845,24 +874,10 @@
 },
 {
 "name": "몬스테라",
-"days": 13,
-"qty": 390,
-"amount": 774420,
+"days": 14,
+"qty": 402,
+"amount": 802020,
 "varieties": 2
-},
-{
-"name": "이베리스",
-"days": 3,
-"qty": 70,
-"amount": 768270,
-"varieties": 2
-},
-{
-"name": "카랑코에",
-"days": 1,
-"qty": 80,
-"amount": 730000,
-"varieties": 1
 },
 {
 "name": "탑사철",
@@ -879,13 +894,6 @@
 "varieties": 1
 },
 {
-"name": "금잔화",
-"days": 6,
-"qty": 227,
-"amount": 642500,
-"varieties": 1
-},
-{
 "name": "다정금",
 "days": 4,
 "qty": 118,
@@ -893,10 +901,10 @@
 "varieties": 1
 },
 {
-"name": "헬레보루스",
-"days": 2,
-"qty": 18,
-"amount": 470000,
+"name": "셀륨",
+"days": 12,
+"qty": 265,
+"amount": 462900,
 "varieties": 2
 },
 {
@@ -907,13 +915,6 @@
 "varieties": 1
 },
 {
-"name": "셀륨",
-"days": 11,
-"qty": 255,
-"amount": 444000,
-"varieties": 1
-},
-{
 "name": "금사철",
 "days": 13,
 "qty": 284,
@@ -921,11 +922,25 @@
 "varieties": 1
 },
 {
+"name": "말채나무",
+"days": 1,
+"qty": 100,
+"amount": 390000,
+"varieties": 2
+},
+{
 "name": "광나무(여정목)",
 "days": 4,
 "qty": 149,
 "amount": 385460,
 "varieties": 1
+},
+{
+"name": "동백",
+"days": 3,
+"qty": 137,
+"amount": 385120,
+"varieties": 2
 },
 {
 "name": "스위트피",
@@ -998,13 +1013,6 @@
 "varieties": 1
 },
 {
-"name": "동백",
-"days": 2,
-"qty": 61,
-"amount": 165050,
-"varieties": 1
-},
-{
 "name": "명자란",
 "days": 2,
 "qty": 135,
@@ -1013,9 +1021,9 @@
 },
 {
 "name": "홍죽",
-"days": 1,
-"qty": 48,
-"amount": 100320,
+"days": 2,
+"qty": 69,
+"amount": 144420,
 "varieties": 1
 },
 {
@@ -1030,6 +1038,13 @@
 "days": 2,
 "qty": 39,
 "amount": 87600,
+"varieties": 1
+},
+{
+"name": "아킬레아",
+"days": 1,
+"qty": 12,
+"amount": 84000,
 "varieties": 1
 },
 {
@@ -1061,10 +1076,24 @@
 "varieties": 1
 },
 {
+"name": "크리스탈",
+"days": 1,
+"qty": 21,
+"amount": 35910,
+"varieties": 1
+},
+{
 "name": "사철나무",
 "days": 1,
 "qty": 20,
 "amount": 30000,
+"varieties": 1
+},
+{
+"name": "알리움",
+"days": 1,
+"qty": 4,
+"amount": 28000,
 "varieties": 1
 },
 {
