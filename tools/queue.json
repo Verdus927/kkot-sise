@@ -876,7 +876,8 @@
 },
 {
 "name": "말채나무",
-"hint": ""
+"hint": "Cut branch material (말채 스틱): a tied bundle of 8~12 long, straight, slender bare stems of red-twig dogwood, glossy deep crimson-red bark with small pale lenticel dots and tiny pointed buds at the nodes, a few thin side twigs; NO flowers and NO leaves, it is used for its colored stems only; bundle tied with a thin string near the bottom",
+"sci": "Cornus alba (red-twig dogwood cut stems)"
 },
 {
 "name": "크리스탈",
@@ -884,18 +885,22 @@
 },
 {
 "name": "아킬레아",
-"hint": ""
+"hint": "Cut-flower yarrow (절화용 아킬레아): long straight stems with large flat-topped umbel clusters made of many tiny florets, mixed bouquet of several colors: soft pink, cherry red, creamy yellow, white and terracotta peach; fine feathery fern-like grey-green leaves along the stems; 5~7 stems",
+"sci": "Achillea millefolium cut flower hybrids"
 },
 {
 "name": "알리움",
-"hint": ""
+"hint": "Cut-flower Allium 'Cowanii': slender straight green stems topped with loose open rounded umbels of small pure white star-shaped flowers with a tiny dark green ovary in the center, airy not a dense ball; 5~7 stems, no leaves",
+"sci": "Allium cowanii (Allium neapolitanum Cowanii)"
 },
 {
 "name": "미리오그라다스",
-"hint": ""
+"hint": "Cut foliage of Asparagus myriocladus (아스파라거스 미리오클라두스): long arching thin stems with dense fluffy clusters of very fine bright green needle-like leaves arranged in soft tufts along the stem, airy cloud-like greenery filler, no flowers; 4~6 stems",
+"sci": "Asparagus umbellatus / Asparagus myriocladus foliage"
 },
 {
 "name": "뽀삐",
-"hint": ""
+"hint": "Cut-flower Iceland poppy: long thin leafless slightly curving hairy stems, cup-shaped flowers with 4 large crinkled tissue-paper-like translucent petals and a green center with a ring of yellow stamens, plus a couple of hairy nodding oval buds; mixed colors orange, yellow, coral pink, white; no leaves on the stems; 5~7 stems",
+"sci": "Papaver nudicaule (Iceland poppy)"
 }
 ]
