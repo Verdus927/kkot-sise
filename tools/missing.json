@@ -1,8 +1,8 @@
 [
  {
   "name": "골드킹",
-  "days": 4,
-  "qty": 800,
+  "days": 3,
+  "qty": 600,
   "varieties": [
    "골드킹"
   ]
@@ -29,6 +29,14 @@
   "qty": 40,
   "varieties": [
    "백야"
+  ]
+ },
+ {
+  "name": "아티쵸크",
+  "days": 1,
+  "qty": 3,
+  "varieties": [
+   "아티쵸크"
   ]
  }
 ]
